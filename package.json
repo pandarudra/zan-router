@@ -1,0 +1,15 @@
+{
+  "name": "zan-router",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Cost- and latency-aware routing of AI jobs across Nebius Token Factory models",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "catalog": "node --experimental-strip-types src/cli.ts catalog",
+    "route": "node --experimental-strip-types src/cli.ts route"
+  },
+  "keywords": ["llm", "router", "nebius", "token-factory", "cost", "latency"]
+}
